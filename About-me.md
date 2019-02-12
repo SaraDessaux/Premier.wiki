@@ -1,0 +1,1 @@
+Salut, mon nom est Sara et j’aime me maquiller. Pour cette raison, je suis souvent à la recherche de nouvelles astuces et techniques de maquillage. En consultant le site [www.josefine-mag.fr](http://www.josefine-mag.fr), j’y ai pu voir récemment un article sur les différents types de maquillage à adopter pour cette année 2019. N’est-ce pas intéressant ? 
